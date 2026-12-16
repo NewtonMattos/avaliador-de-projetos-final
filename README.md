@@ -258,3 +258,5 @@ São **65 requisições em 6 pastas**, todas com testes automáticos (status esp
 | 4. Alunos | CRUD, busca por nome e uuid, vínculo com projeto, regras 409/422 |
 | 5. Avaliações | nota final, 409, 422, 403 de outro professor, resultado e ranking |
 | 6. Exclusões | regras de exclusão (409/422) e limpeza dos dados (204) |
+#   a v a l i a d o r - d e - p r o j e t o s - f i n a l  
+ 
